@@ -1,0 +1,233 @@
+/* ===== RENKLER ===== */
+:root {
+    --krem: #FAF5EE;
+    --pembe-acik: #F9E1E6;
+    /* kart arka planı */
+    --pembe: #E5A9B4;
+    /* nav, footer */
+    --pembe-koyu: #D88C9A;
+    /* çizgiler, çerçeveler */
+    --koyu-kahve: #3E2723;
+    /* ana yazı */
+    --tarcin: #A65E44;
+    /* fiyatlar, vurgular */
+}
+
+/* ===== GENEL AYARLAR ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background-color: var(--krem);
+    color: var(--koyu-kahve);
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+/* ===== BAŞLIK BÖLÜMÜ ===== */
+header {
+    text-align: center;
+    padding: 40px 20px 20px;
+}
+
+header h1 {
+    color: var(--tarcin);
+    font-size: 2.6rem;
+}
+
+/* ===== NAVİGASYON ===== */
+nav {
+    background-color: var(--pembe);
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 14px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: var(--koyu-kahve);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+nav a:hover {
+    color: var(--tarcin);
+}
+
+/* ===== ARAMA KUTUSU ===== */
+.arama {
+    max-width: 1000px;
+    margin: 20px auto 0;
+    padding: 0 20px;
+}
+
+.arama input {
+    width: 100%;
+    padding: 10px 16px;
+    border: 1px solid var(--pembe-koyu);
+    border-radius: 20px;
+    background-color: #fff;
+    color: var(--koyu-kahve);
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+/* ===== MENÜ BÖLÜMLERİ ===== */
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+    scroll-margin-top: 70px;
+}
+
+section h2 {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding-bottom: 8px;
+    border-bottom: 3px solid var(--pembe-koyu);
+}
+
+section h2::before,
+section h2::after {
+    content: " 🌸 ";
+}
+
+/* ===== KATEGORİ KARTLARI ===== */
+.kategori-listesi {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.kategori-karti {
+    height: 200px;
+    border: 1px solid var(--pembe-koyu);
+    border-radius: 12px;
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.kategori-karti:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 14px rgba(107, 68, 35, 0.15);
+}
+
+.kategori-karti span {
+    color: #fff;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+}
+
+/* ===== ÜRÜN LİSTESİ ===== */
+.geri-butonu {
+    background-color: var(--pembe-acik);
+    border: 1px solid var(--pembe-koyu);
+    color: var(--koyu-kahve);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-family: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-bottom: 16px;
+}
+
+.geri-butonu:hover {
+    background-color: var(--pembe);
+}
+
+.kategori-basligi {
+    text-align: center;
+    padding-bottom: 8px;
+    border-bottom: 3px solid var(--pembe-koyu);
+    margin-bottom: 20px;
+}
+
+.kategori-basligi::before,
+.kategori-basligi::after {
+    content: " 🌸 ";
+}
+
+.urun-listesi {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 20px;
+}
+
+/* ===== ÜRÜN KARTLARI ===== */
+article {
+    background-color: var(--pembe-acik);
+    border: 1px solid var(--pembe-koyu);
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+article:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 14px rgba(107, 68, 35, 0.15);
+}
+
+article p,
+article ul {
+    flex-grow: 1;
+}
+
+article ul {
+    padding-left: 20px;
+}
+
+article span {
+    color: var(--tarcin);
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+/* ===== ALT BİLGİ ===== */
+footer {
+    background-color: var(--pembe);
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+article img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.sonuc-yok {
+    text-align: center;
+    padding: 40px 0;
+}
