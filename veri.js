@@ -8,10 +8,10 @@ const menu = [
             { ad: "Latte", aciklama: "Sıcak veya soğuk", fiyat: 250, gorsel: "images/latte.jpeg" },
             { ad: "Cappuccino", aciklama: "Sıcak veya soğuk", fiyat: 220, gorsel: "images/cappuccino.jpeg" },
             { ad: "Mocha", aciklama: "Sıcak veya soğuk", fiyat: 260, gorsel: "images/mocha.jpeg" },
-            { ad: "Flat White", aciklama: "Sıcak veya soğuk", fiyat: 210, gorsel: "images/americano.jpeg" },
-            { ad: "Espresso", aciklama: "Sıcak veya soğuk", fiyat: 250, gorsel: "images/latte.jpeg" },
-            { ad: "Türk Kahvesi", aciklama: "Az/Çok ve şekersiz", fiyat: 220, gorsel: "images/cappuccino.jpeg" },
-            { ad: "Geleneksel Kahve", aciklama: "Dibek ve Menengiç", fiyat: 260, gorsel: "images/mocha.jpeg" }
+            { ad: "Flat White", aciklama: "Sıcak veya soğuk", fiyat: 210, gorsel: "images2/flatwhite.jpg" },
+            { ad: "Espresso", aciklama: "Sıcak veya soğuk", fiyat: 250, gorsel: "images2/espresso.jpg" },
+            { ad: "Türk Kahvesi", aciklama: "Az/Çok ve şekersiz", fiyat: 220, gorsel: "images2/turkkahvesi.jpg" },
+            { ad: "Geleneksel Kahve", aciklama: "Dibek ve Menengiç", fiyat: 260, gorsel: "images2/dibek.jpg" }
         ]
     },
     {
@@ -23,10 +23,10 @@ const menu = [
             { ad: "Milkshake", aciklama: "Çilekli, çikolatalı veya muzlu", fiyat: 250, gorsel: "images/milkshake.jpeg" },
             { ad: "Çay", aciklama: "Demleme siyah çay, bitki çayları (ıhlamur, adaçayı, kış çayı)", fiyat: 100, gorsel: "images/tea.jpeg" },
             { ad: "Sıcak Çikolata", aciklama: "Sütlü, bitter veya beyaz çikolatalı", fiyat: 150, gorsel: "images/sicakcikolata.jpeg" },
-            { ad: "Maden Suyu", aciklama: "Sade, elmalı ,limonlu", fiyat: 180, gorsel: "images/icetea.jpeg" },
-            { ad: "Gazlı İçecekler", aciklama: "Kola, gazoz ve çeşitli meyve aromalı gazlı meşrubatlar.", fiyat: 250, gorsel: "images/milkshake.jpeg" },
-            { ad: "Sütlü ve Yoğurtlu İçecekler", aciklama: "Ayran, kefir ve smoothie çeşitleri.", fiyat: 100, gorsel: "images/milkshake.jpeg" },
-            { ad: "Geleneksel Soğuk İçecekler", aciklama: "• Şalgam suyu, Osmanlı şerbetleri ve kompostolar.", fiyat: 150, gorsel: "images/sicakcikolata.jpeg" }
+            { ad: "Maden Suyu", aciklama: "Sade, elmalı ,limonlu", fiyat: 180, gorsel: "images2/soda.jpg" },
+            { ad: "Gazlı İçecekler", aciklama: "Kola, gazoz ve çeşitli meyve aromalı gazlı meşrubatlar.", fiyat: 250, gorsel: "images2/gazlıicecek.jpg" },
+            { ad: "Sütlü ve Yoğurtlu İçecekler", aciklama: "Ayran, kefir ve smoothie çeşitleri.", fiyat: 100, gorsel: "images2/smoothie.jpg" },
+            { ad: "Geleneksel Soğuk İçecekler", aciklama: "• Şalgam suyu, Osmanlı şerbetleri ve kompostolar.", fiyat: 150, gorsel: "images2/serbet.jpg" }
         ]
     },
     {
@@ -38,10 +38,10 @@ const menu = [
             { ad: "Kurabiye", aciklama: "Sütlü, bitter veya beyaz çikolatalı", fiyat: 100, gorsel: "images/cookie.jpeg" },
             { ad: "Brownie", aciklama: "Sütlü veya beyaz çikolatalı", fiyat: 250, gorsel: "images/brownie.jpeg" },
             { ad: "Kruvasan", aciklama: "Sade veya çikolatalı kruvasan", fiyat: 350, gorsel: "images/kruvasan.jpeg" },
-            { ad: "Sufle", aciklama: "Dondurmalı veya dondurmasız", fiyat: 250, gorsel: "images/cheeseecake.jpeg" },
-            { ad: "Magnolia", aciklama: "Çilekli ya da muzlu", fiyat: 250, gorsel: "images/cookie.jpeg" },
-            { ad: "Ekler", aciklama: "Çikolatalı, çilekli, karamelli", fiyat: 250, gorsel: "images/brownie.jpeg" },
-            { ad: "Makaron", aciklama: "Elmalı, çilekli, orman meyveli, muzlu", fiyat: 80, gorsel: "images/kruvasan.jpeg" }
+            { ad: "Sufle", aciklama: "Dondurmalı veya dondurmasız", fiyat: 250, gorsel: "images2/Sufle.jpg" },
+            { ad: "Magnolia", aciklama: "Çilekli ya da muzlu", fiyat: 250, gorsel: "images2/magnolia.jpg" },
+            { ad: "Ekler", aciklama: "Çikolatalı, çilekli, karamelli", fiyat: 250, gorsel: "images2/ekler.jpg" },
+            { ad: "Makaron", aciklama: "Elmalı, çilekli, orman meyveli, muzlu", fiyat: 80, gorsel: "images2/makaron.jpg" }
         ]
     },
     {
@@ -53,10 +53,10 @@ const menu = [
             { ad: "Tostlar", aciklama: "Kaşarlı, sucuklu, bazlama veya üç peynirli tost", fiyat: 150, gorsel: "images/tost.jpeg" },
             { ad: "Ekşi Mayalı Ekmek", aciklama: "Cevizli, zeytinli, üzümlü veya fesleğenli", fiyat: 250, gorsel: "images/ekmek1.jpg" },
             { ad: "Mini Kahvaltı Tabağı", aciklama: "Peynir, zeytin, çeri domates, salatalık, tereyağı, bal veya reçel, haşlanmış yumurta", fiyat: 350, gorsel: "images/mini-breakfast.jpeg" },
-            { ad: "Kiş (Quiche)", aciklama: "Ispanaklı, mantarlı veya sebzeli tuzlu turta.", fiyat: 250, gorsel: "images/sandvic.jpeg" },
-            { ad: "Börek ve Poğaça Çeşitleri", aciklama: " Su böreği, kol böreği, peynirli veya zeytinli dereotlu poğaçalar.", fiyat: 150, gorsel: "images/tost.jpeg" },
-            { ad: "Gözleme", aciklama: "peynirli, patatesli, kıymalı veya ıspanaklı", fiyat: 250, gorsel: "images/ekmek1.jpg" },
-            { ad: "Salatalar", aciklama: "Sezar salata, ton balıklı, ızgara tavuklu veya kinoa/avokadolu yeşil salatalar.", fiyat: 350, gorsel: "images/mini-breakfast.jpeg" }
+            { ad: "Kiş (Quiche)", aciklama: "Ispanaklı, mantarlı veya sebzeli tuzlu turta.", fiyat: 250, gorsel: "images2/quiche.jpg" },
+            { ad: "Börek ve Poğaça Çeşitleri", aciklama: " Su böreği, kol böreği, peynirli veya zeytinli dereotlu poğaçalar.", fiyat: 150, gorsel: "images2/pogaca.jpg" },
+            { ad: "Gözleme", aciklama: "peynirli, patatesli, kıymalı veya ıspanaklı", fiyat: 250, gorsel: "images2/gozleme.jpg" },
+            { ad: "Salatalar", aciklama: "Sezar salata, ton balıklı, ızgara tavuklu veya kinoa/avokadolu yeşil salatalar.", fiyat: 350, gorsel: "images2/salata.jpg" }
         ]
     },
     {
